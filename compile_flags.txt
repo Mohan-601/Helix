@@ -1,0 +1,5 @@
+-std=c++17
+-IHelix/src
+-ISandbox/src
+-DHX_PLATFORM_WINDOWS
+-DHX_DEBUG
